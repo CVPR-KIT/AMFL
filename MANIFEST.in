@@ -1,2 +1,2 @@
 include CITATION.cff
-include docs/paper-alignment.md
+include requirements.txt
