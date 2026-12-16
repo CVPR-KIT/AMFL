@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: Please cite the NeurIPS paper if you use AMFL.
+title: Active Memory Feedback Loop for Fast–Slow Dynamics in Liquid Neural Networks
+type: software
+authors:
+  - given-names: Bishal
+    family-names: Swain
+  - given-names: Joonhyeon
+    family-names: Bae
+  - given-names: Jaepil
+    family-names: Ko
+preferred-citation:
+  type: conference-paper
+  title: Active Memory Feedback Loop for Fast–Slow Dynamics in Liquid Neural Networks
+  authors:
+    - given-names: Bishal
+      family-names: Swain
+    - given-names: Joonhyeon
+      family-names: Bae
+    - given-names: Jaepil
+      family-names: Ko
+  collection-title: Advances in Neural Information Processing Systems
+  year: 2026
+  url: https://openreview.net/forum?id=zGqWYYr0Vc

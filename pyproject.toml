@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amfl-lnn"
+version = "0.1.0"
+description = "Active Memory Feedback Loop for Fast–Slow Dynamics in Liquid Neural Networks"
+readme = "README.md"
+requires-python = ">=3.10"
+license-files = ["LICENSES/*", "NOTICE.md"]
+authors = [
+  { name = "Bishal Swain" },
+  { name = "Joonhyeon Bae" },
+  { name = "Jaepil Ko" },
+]
+dependencies = ["numpy>=2.2,<3", "torch>=2.9.1,<3"]
+
+[project.urls]
+Paper = "https://openreview.net/forum?id=zGqWYYr0Vc"
+Poster = "https://neurips.cc/virtual/2026/loc/sydney/poster/148250"
+
+[tool.setuptools.packages.find]
+where = ["src"]
