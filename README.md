@@ -42,6 +42,28 @@ Mean values from Table 1. The paper reports the strongest result on six of seven
 | Power | Squared error ↓ | 0.592 | **0.414** |
 | UCI-HAR | Accuracy ↑ | 84.22% | **93.26%** |
 
+### Robustness to missing input segments
+
+Paper Figure 2 shows UCI-HAR accuracy and retention relative to clean-input accuracy as randomly selected input segments are removed.
+
+<p align="center">
+  <a href="docs/images/uci-har-input-sparsity.png"><img src="docs/images/uci-har-input-sparsity.png" alt="UCI-HAR accuracy curves and a retention heatmap from zero to 20 percent input sparsity." width="840"></a>
+</p>
+
+### Refinement dynamics
+
+Paper Figure 4 tracks two Iconic Memory slots in PCA space. Marker 1 is the initialization from Short-Term Memory. Markers 2–4 show their locations after successive refinement updates against the Hopfield retrieval potential.
+
+<p align="center">
+  <a href="docs/images/iconic-memory-slot-updates.jpg"><img src="docs/images/iconic-memory-slot-updates.jpg" alt="Hopfield retrieval potential for slots 5 and 11, with four numbered markers tracing each slot's updates." width="740"></a>
+</p>
+
+Paper Figure 5 projects the hidden-state trajectory of the same input sequence for one through four refinement passes.
+
+<p align="center">
+  <a href="docs/images/refinement-trajectories.png"><img src="docs/images/refinement-trajectories.png" alt="Four PCA trajectory panels showing how the hidden-state path changes with the number of refinement passes." width="840"></a>
+</p>
+
 ## Setup
 
 From the repository checkout, create a Python 3.10+ environment and install the package.

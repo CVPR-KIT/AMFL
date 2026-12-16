@@ -1,2 +1,5 @@
 include CITATION.cff
 include requirements.txt
+include docs/images/uci-har-input-sparsity.png
+include docs/images/iconic-memory-slot-updates.jpg
+include docs/images/refinement-trajectories.png
