@@ -14,19 +14,9 @@
 
 AMFL refines an input sequence over several Liquid Time-Constant (LTC) passes. The last hidden state of each pass queries sequence-local Iconic Memory (IM), which adapts through a novelty-gated Oja update. The retrieval residual updates one feedback vector per sequence, shared across all timesteps of the next pass. The final state queries the trainable Short-Term Memory (STM) once for prediction.
 
-```mermaid
-flowchart LR
-    input["Input sequence"] --> ltc["Full LTC pass"]
-    ltc --> state["Final hidden state"]
-    stm["Trainable STM"] -->|"Detached copy at sequence start"| im["Iconic Memory"]
-    state --> im
-    im --> update["Novelty-gated residual"]
-    state --> update
-    update --> feedback["One feedback vector per sequence"]
-    feedback -->|"Next pass"| ltc
-    state -->|"After final pass"| readout["STM readout and prediction"]
-    stm --> readout
-```
+<p align="center">
+  <a href="docs/images/architecture.png"><img src="docs/images/architecture.png" alt="Overview of AMFL showing the liquid refinement loop, Iconic Memory retrieval and adaptation, the residual feedback buffer, and the final Short-Term Memory readout." width="840"></a>
+</p>
 
 ## Reported results
 
